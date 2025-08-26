@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+
+
+.container{
+
+    display: flex;
+    justify-content: center;
+    gap: 99px;
+}
+
+
+.j1{
+    text-align: center;
+}
+
+.con2{
+    display: flex;
+    justify-content: space-around;
+}
+
+.con3{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+
